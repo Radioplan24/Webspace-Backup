@@ -1,0 +1,29 @@
+# Zugangsdaten und Einstellungen (entstehen bei der Installation, nie ins Repo)
+backup/config.php
+backup/data/
+backup/storage/
+.auth.json
+backup-agent.config.php
+bk-*.php
+*.local.php
+.env
+
+# Sicherungen und Laufzeitdaten
+snapshots/
+tmp/
+trash/
+*.log
+*.sql
+*.sql.gz
+
+# Fertige Pakete
+/dist/
+*.zip
+*.tar
+*.tar.gz
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
